@@ -37,4 +37,4 @@ If you don't want license headers in the code-behind files of your ASP pages and
 
 
 
-See also Expandable Properties.
+See also [Expandable Properties](https://github.com/rubicon-oss/LicenseHeaderManager/wiki/Expendable-Properties).
