@@ -7,10 +7,9 @@ The following properties are currently supported:
 *     %CreationYear%, %CreationMonth%, %CreationDay%, %CreationTime% expand to the respective file creation DateTime properties (time is in short time format),
 *     %CurrentYear%, %CurrentMonth%, %CurrentDay%, %CurrentTime% expand to the respective current DateTime properties (time is in short time format),
 *     %UserName% expands to the name (login) of the current user
-*     %UserDisplayName% expands to the full name of the current user (since 1.6)
 *     %Project% expands to the name of the containing project (since 1.4)
 *     %Namespace% expands to the first namespace used in the file (since 1.4)
-
+*     %UserDisplayName% expands to the full name of the current user (since 1.6)
 
 For example
 
