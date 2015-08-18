@@ -1,4 +1,4 @@
-[Getting Started](https://github.com/rubicon-oss/LicenseHeaderManager/wiki/Getting-started)
+[Getting Started](https://github.com/rubicon-oss/LicenseHeaderManager/wiki)
 
 ### All Topics
 [Installation](https://github.com/rubicon-oss/LicenseHeaderManager/wiki/Installation)  
