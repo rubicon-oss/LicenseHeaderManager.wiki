@@ -5,4 +5,4 @@ Summary: On Windows 10 it does not find the .dll which is needed for the AD Look
 
 Interestingly enough, you can fix it, by editing the registry. Start "regedit" from the Windows Start Menu and go to HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Microsoft\Windows NT\CurrentVersion where you add "RegisteredOwner" and "RegisteredOrganization" as String value. You may edit their value with your respective username and company name but it seems like you can leave them empty too.
 
-When we can't find the DisplayName, the Property %DisplayName% gets replaced by "<Unknown>". So if you dont use the Property %DisplayName%, you can ignore this warning.
+When we can't find the DisplayName, the Property %DisplayName% gets replaced by "\<Unknown\>". So if you dont use the Property %DisplayName%, you can ignore this warning.
