@@ -7,4 +7,4 @@ Sadly we cannot retain empty lines on top of the file or between a skipped expre
 * Rule 2: When removing the licenseheader, all empty lines on top of the files are deleted.
 * Rule 3: When adding a licenseheader to a file containing empty lines at the top, these empty lines will be deleted.
 * Rule 4: When encountering Skipped Expressions, the lines after the Skipped Expression are considered as "on top of the file" and empty lines are handled according to the rules above.
-  * * Remark 4.1: The Skipped Expression may be edited in the settings to skip empty lines, which makes it possible to retain an empty file after a skipped expression, if wanted.
+  * Remark 4.1: The Skipped Expression may be edited in the settings to skip empty lines, which makes it possible to retain an empty file after a skipped expression, if wanted.
