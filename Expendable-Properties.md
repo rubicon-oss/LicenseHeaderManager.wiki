@@ -3,13 +3,13 @@ Within the headers configured in your license header definition files, you can u
 The following properties are currently supported:
 
 * %FullFileName% expands to the full file name (including directory path),
-*     %FileName% expands to the file name,
-*     %CreationYear%, %CreationMonth%, %CreationDay%, %CreationTime% expand to the respective file creation DateTime properties (time is in short time format),
-*     %CurrentYear%, %CurrentMonth%, %CurrentDay%, %CurrentTime% expand to the respective current DateTime properties (time is in short time format),
-*     %UserName% expands to the name (login) of the current user
-*     %Project% expands to the name of the containing project (since 1.4)
-*     %Namespace% expands to the first namespace used in the file (since 1.4)
-*     %UserDisplayName% expands to the full name of the current user (since 1.6)
+* %FileName% expands to the file name,
+* %CreationYear%, %CreationMonth%, %CreationDay%, %CreationTime% expand to the respective file creation DateTime properties (time is in short time format),
+* %CurrentYear%, %CurrentMonth%, %CurrentDay%, %CurrentTime% expand to the respective current DateTime properties (time is in short time format),
+* %UserName% expands to the name (login) of the current user
+* %Project% expands to the name of the containing project (since 1.4)
+* %Namespace% expands to the first namespace used in the file (since 1.4)
+* %UserDisplayName% expands to the full name of the current user (since 1.6)
 
 For example
 
