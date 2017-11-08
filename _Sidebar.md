@@ -19,3 +19,7 @@
 
 ### Development
 [Pull Requests](https://github.com/rubicon-oss/LicenseHeaderManager/wiki/Pull-Requests)
+
+### Design decisions
+[Newline behaviour of the LicenseHeaderManager](https://github.com/rubicon-oss/LicenseHeaderManager/wiki/Newline-behaviour-of-the-LicenseHeaderManager)
+[When should a Context Menu Button be greyed out and when should it be hidden?](https://github.com/rubicon-oss/LicenseHeaderManager/wiki/When-should-a-Context-Menu-Button-be-greyed-out-and-when-should-it-be-hidden%3F)
