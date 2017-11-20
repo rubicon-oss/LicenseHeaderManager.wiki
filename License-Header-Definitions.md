@@ -1,4 +1,4 @@
-The actual license headers are defined in .licenseheader files. You can add such a file to your project by right-clicking on the project in the solution explorer and selecting Add New License Header Definition File To Project in the License Headers sub menu. You can also add an existing file which can be useful if you want to share your license header definitions between projects.
+The actual license headers are defined in .licenseheader files. You can add such a file to your project by right-clicking on the project in the solution explorer and selecting Add New License Header Definition File To Project in the License Headers sub menu. You can also add an existing file which can be useful if you want to share your license header definitions between projects. Since 2.0.3 it is possible to add a solution wide header definitions file, which can be used if you want to apply your header definitions to all projects in your solution. It can be created by right-clicking on the solution in the solution explorer.
 
 The structure of the file is quite simple:
 
