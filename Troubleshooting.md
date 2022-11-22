@@ -1,4 +1,4 @@
-# ActivityLog.xml
+# Start-Up errors in Visual Studio
 
 In case Visual Studio displays an error with "ActivityLog.xml" during startup, please check the file if it contains the following
 ```
