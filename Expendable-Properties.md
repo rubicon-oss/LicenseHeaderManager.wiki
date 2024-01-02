@@ -24,4 +24,4 @@ into .cs files. Note that the properties are updated every time the header is re
 
 This feature is available since release 1.3.
 
-Note that with Git, the file's creation timestamp is populated based on the repositories clone date, not the git log.
+Note that with Git, the file's creation timestamp is populated based on the repositories clone date, not the Git log.
